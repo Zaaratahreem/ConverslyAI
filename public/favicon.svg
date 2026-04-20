@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title>Signal Board</title>
+  <defs>
+    <linearGradient id="g" x1="12" x2="52" y1="10" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1c1a16" />
+      <stop offset="1" stop-color="#bc9352" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="18" fill="#fbf8f1" />
+  <rect x="12" y="12" width="40" height="40" rx="12" fill="url(#g)" />
+  <path fill="#fbf8f1" d="M21 24h22v4H21zM21 31h14v4H21zM21 38h18v4H21z" />
+</svg>
